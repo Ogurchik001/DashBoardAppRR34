@@ -1,0 +1,130 @@
+﻿<Page x:Class="DashBoardAppRR34.View.Page.DashBoardPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006" 
+      xmlns:d="http://schemas.microsoft.com/expression/blend/2008" 
+      xmlns:local="clr-namespace:DashBoardAppRR34.View.Page"
+      mc:Ignorable="d" 
+      d:DesignHeight="450" d:DesignWidth="1200"
+      Title="DashBoardPage">
+
+    <Grid Margin="20">
+        <Grid.RowDefinitions>
+            <RowDefinition Height="auto" />
+            <RowDefinition Height="20" />
+            <RowDefinition Height="auto" />
+            <RowDefinition Height="20" />
+            <RowDefinition Height="auto" />
+            <RowDefinition Height="20" />
+            <RowDefinition Height="auto" />
+            <RowDefinition Height="1*" />
+        </Grid.RowDefinitions>
+        
+
+
+        <Expander Header="Общая статистика" FontSize="20">
+
+            <Grid Margin="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="1*" />
+                    <ColumnDefinition Width="20" />
+                    <ColumnDefinition Width="1*" />
+                    <ColumnDefinition Width="20" />
+                    <ColumnDefinition Width="1*" />
+                </Grid.ColumnDefinitions>
+            
+            <Border Background="LightSkyBlue" CornerRadius="15" Padding="20">
+                <StackPanel HorizontalAlignment="Center">
+                    <TextBlock Name="FridgesCountTbl" FontSize="50" Text="16" FontWeight="SemiBold" TextAlignment="Center"/>
+                    <TextBlock Text ="морозильных аппаратов" FontSize="16" TextWrapping="Wrap" TextAlignment="Center"/>
+                </StackPanel>
+            </Border>
+
+            <Border Background="LightCyan" CornerRadius="15" Padding="20" Grid.Column="2">
+                <StackPanel HorizontalAlignment="Center" >
+                    <TextBlock Name="ProductCountTbl" FontSize="50" Text="16" FontWeight="SemiBold" TextAlignment="Center"/>
+                    <TextBlock Text ="товаров" FontSize="16" TextWrapping="Wrap" TextAlignment="Center"/>
+                </StackPanel>
+            </Border>
+
+            <Border Background="CadetBlue" CornerRadius="15" Padding="20" Grid.Column="4">
+                <StackPanel HorizontalAlignment="Center">
+                    <TextBlock Name="SupplierCountTbl" FontSize="50" Text="16" FontWeight="SemiBold" TextAlignment="Center"/>
+                    <TextBlock Text ="поставщиков" FontSize="16" TextWrapping="Wrap" TextAlignment="Center"/>
+                </StackPanel>
+            </Border>
+
+            </Grid>
+        </Expander>
+
+        <Expander Grid.Row="2" Header="Статистика по объему" FontSize="20">
+            <Grid Margin="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="1*" />
+                    <ColumnDefinition Width="20" />
+                    <ColumnDefinition Width="1*" />
+                    <ColumnDefinition Width="20" />
+                    <ColumnDefinition Width="1*" />
+                </Grid.ColumnDefinitions>
+
+                <Border Background="CadetBlue" CornerRadius="15" Padding="20" Grid.Column="0" Grid.Row="2">
+                    <StackPanel HorizontalAlignment="Center">
+                        <TextBlock Name="TotalVolumeTbl" FontSize="50" Text="12 500л" FontWeight="SemiBold" TextAlignment="Center"/>
+                        <TextBlock Text ="общий доступный объём" FontSize="16" TextWrapping="Wrap" TextAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+
+                <Border Background="LightCyan" CornerRadius="15" Padding="20" Grid.Column="2" Grid.Row="2">
+                    <StackPanel HorizontalAlignment="Center" >
+                        <TextBlock Name="UsedVolumeTbl" FontSize="50" Text="12 500л" FontWeight="SemiBold" TextAlignment="Center"/>
+                        <TextBlock Text ="занятый объем" FontSize="16" TextWrapping="Wrap" TextAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+
+                <Border Background="LightSkyBlue" CornerRadius="15" Padding="20" Grid.Column="4" Grid.Row="2">
+                    <StackPanel HorizontalAlignment="Center">
+                        <TextBlock Name="FreeVolumeTbl" FontSize="50" Text="12 500л" FontWeight="SemiBold" TextAlignment="Center"/>
+                        <TextBlock Text ="свободный объем" FontSize="16" TextWrapping="Wrap" TextAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+            </Grid>
+        </Expander>
+        <Expander Grid.Row="4" Header="Накладные" FontSize="20">
+            <Grid Margin="10">
+                <Grid.ColumnDefinitions>
+                    <ColumnDefinition Width="1*" />
+                    <ColumnDefinition Width="20" />
+                    <ColumnDefinition Width="1*" />
+                    <ColumnDefinition Width="20" />
+                    <ColumnDefinition Width="1*" />
+                </Grid.ColumnDefinitions>
+
+                <Border Background="CadetBlue" CornerRadius="15" Padding="20" Grid.Column="0" Grid.Row="2">
+                    <StackPanel HorizontalAlignment="Center">
+                        <TextBlock Name="CurrentYearReceiptTbl" FontSize="50" Text="5" FontWeight="SemiBold" TextAlignment="Center"/>
+                        <TextBlock Text ="в текущем году" FontSize="16" TextWrapping="Wrap" TextAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+                <Border Background="CornflowerBlue" CornerRadius="15" Padding="20" Grid.Column="2" Grid.Row="2">
+                    <StackPanel HorizontalAlignment="Center">
+                        <TextBlock Name="AverageProductInReceiptTbl" FontSize="50" Text="15" FontWeight="SemiBold" TextAlignment="Center"/>
+                        <TextBlock Text ="товаров в накладной (среднее)" FontSize="16" TextWrapping="Wrap" TextAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+                <Border Background="CornflowerBlue" CornerRadius="15" Padding="20" Grid.Column="4" Grid.Row="2">
+                    <StackPanel HorizontalAlignment="Center">
+                        <TextBlock Name="ProductInReceiptTbl" FontSize="50" Text="15" FontWeight="SemiBold" TextAlignment="Center"/>
+                        <TextBlock Text ="товаров в накладной" FontSize="16" TextWrapping="Wrap" TextAlignment="Center"/>
+                    </StackPanel>
+                </Border>
+
+            </Grid>
+        </Expander>
+        <Expander Grid.Row="6" Header="Затраты по поставщикам" FontSize="20">
+            
+        </Expander>
+
+
+
+    </Grid>
+</Page>
